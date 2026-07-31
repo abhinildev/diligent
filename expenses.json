@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bb4386aa-07da-41e2-8e51-0d93a8afb449",
+    "title": "Bus",
+    "amount": 100,
+    "category": "Travel",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "1820af47-6bed-429a-8776-671ceab1a5e0",
+    "title": "Pizza",
+    "amount": 500,
+    "category": "Food",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "03b3afa9-2cb4-46c3-9088-9756431de79f",
+    "title": "Uber",
+    "amount": 300,
+    "category": "Travel",
+    "date": "2026-07-31"
+  }
+]
